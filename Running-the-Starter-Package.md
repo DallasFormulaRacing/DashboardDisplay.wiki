@@ -4,6 +4,9 @@
 3. [Flash the Image to the SD Card](#flash-the-image-to-the-sd-card)
 4. [Reading Serial Output](#reading-serial-output)
 
+## Overview
+This article is ideal for new developers to test their development board and familiarize with tools available through the Linux terminal. See ST's page on the difference between the [stm32MPU Embedded Software Packages](https://wiki.st.com/stm32mpu/wiki/Which_STM32MPU_Embedded_Software_Package_better_suits_your_needs).
+
 ## USB Serial Link
 Install libusb:
 ```
