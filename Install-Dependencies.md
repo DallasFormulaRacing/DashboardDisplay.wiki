@@ -16,7 +16,7 @@ nano .bashrc
 ```
 
 At the bottom of the file, add the following line to add the binaries to your paths. Then, save and close the file.
-- When using `nano` to edit the file, `ctrl+o` followed by `enter` to write to the file, then `ctrl+x` to exit.
+- When using `nano` to edit the file, press `ctrl+o` followed by `enter` to write to the file, then `ctrl+x` to exit.
 ```
 export PATH=$HOME/STMicroelectronics/STM32Cube/STM32CubeProgrammer/bin:$PATH
 ```
