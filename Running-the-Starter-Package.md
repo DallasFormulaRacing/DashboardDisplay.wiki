@@ -61,7 +61,8 @@ Connect to the STLink interface through board's TTY file:
 sudo minicom -D /dev/ttyACM0
 ```
 
-If `ttyACM0` is not correct file, check the files in the `$HOME/../../dev/` before and after the board's micro-USB is plugged in to detect the correct file.
+- If `ttyACM0` is not the correct file, check the files in the `$HOME/../../dev/` before and after the board's micro-USB is plugged in to detect the correct file.
+- By default, STLink is running with a baud rate of 115200. `minicom` also has this baud rate by default. But, if configuring the settings is ever necessary, do so using the `sudo minicom -s` command.
 
 Press the RESET button, and you will see serial output containing bootup information.
 
