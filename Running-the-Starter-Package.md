@@ -12,6 +12,8 @@ In short:
 - Developer Package: Allows the developer to build applications based on the Linux kernel and uses OpenEmbedded/Yocto for you.
 - Distribution Package: The developer uses OpenEmbedded/Yocto to build their own distro and can include other open source or 3rd party tools.
 
+Running the Starter Package also installs the [OpenSTLinux image](https://wiki.st.com/stm32mpu/wiki/OpenSTLinux_distribution) on the board.
+
 ## USB Serial Link
 Install libusb:
 ```
