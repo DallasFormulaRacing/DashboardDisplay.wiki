@@ -1,0 +1,2 @@
+- [stm32MPU Embedded Software arch](https://wiki.st.com/stm32mpu/wiki/STM32MPU_Embedded_Software_architecture_overview)
+- [stm32M15 Peripherals](https://wiki.st.com/stm32mpu/wiki/STM32MP15_peripherals_overview)
