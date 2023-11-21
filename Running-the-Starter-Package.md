@@ -7,6 +7,11 @@
 ## Overview
 This article is ideal for new developers to test their development board and familiarize with tools available through the Linux terminal. See ST's page on the difference between the [stm32MPU Embedded Software Packages](https://wiki.st.com/stm32mpu/wiki/Which_STM32MPU_Embedded_Software_Package_better_suits_your_needs).
 
+In short:
+- Starter Package: Provides a demo launcher with example programs.
+- Developer Package: Allows the developer to build applications based on the Linux kernel and uses OpenEmbedded/Yocto for you.
+- Distribution Package: The developer uses OpenEmbedded/Yocto to build their own distro and can include other open source or 3rd party tools.
+
 ## USB Serial Link
 Install libusb:
 ```
