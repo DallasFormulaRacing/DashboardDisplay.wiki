@@ -20,4 +20,8 @@ Test that the following command works in a new terminal session:
 ```
 STM32_Programmer_CLI --h
 ```
+
+If successful, you should expect the following output:
  
+![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/b55089a7-42dd-4ce6-8bbc-faba43e90e61)
+
