@@ -1,30 +1,19 @@
 [🏁 Home](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki)
 
-**Hardware Design**
-- [System Overview & PCB]()
-- [CAN]()
+**Developer's Guide**
+- [Install Dependencies]()
+- [Build, Flash, and Debug]()
+- [Viewing Serial Output]()
+- [Branch Naming Convention]()
+- [Style Guide]()
+- [Unit Testing]()
+- [Environment Troubleshooting]()
 
 **Firmware Design**
 - [Tech Stack]()
 - [Architecture Overview]()
 - [File Structure]()
-- [State Machine]()
 
-**Tools**
-- [Viewing Serial Output]()
-- [Debugging]()
+**Components**
+- [CAN]()
 
-
-**Guidelines**
-- [Branch Naming Convention]()
-- [Style Guide]()
-
-
-**Learning Resources**
-- [Onboarding]()
-
-
-**Miscellaneous**
-
-
-**Outdated**
