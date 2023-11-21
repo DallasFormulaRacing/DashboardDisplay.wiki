@@ -13,7 +13,7 @@
 
 **Firmware Design**
 - [Tech Stack]()
-- [Architecture Overview]()
+- [Architecture Overview](https://github.com/DallasFormulaRacing/DashboardDisplay/wiki/Architecture-Overview)
 - [File Structure]()
 
 **Components**
