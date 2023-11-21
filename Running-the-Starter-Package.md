@@ -72,6 +72,5 @@ Eventually, you will be given a terminal prompt looking something like `root@stm
 
 ![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/d0059ec9-ad2e-4514-9a23-d67634e0931e)
 
-
-
+For more information on the board's TTY, check ST's [How to Use TTY with User Terminal](https://wiki.st.com/stm32mpu/wiki/How_to_use_TTY_with_User_Terminal) page.
 
