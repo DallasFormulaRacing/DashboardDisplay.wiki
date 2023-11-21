@@ -1,7 +1,7 @@
 [🏁 Home](https://github.com/DallasFormulaRacing/DataAcquisition2.0/wiki)
 
 **Developer's Guide**
-- [Install Dependencies]()
+- [Install Dependencies](https://github.com/DallasFormulaRacing/DashboardDisplay/wiki/Install-Dependencies)
 - [Build, Flash, and Debug]()
 - [Viewing Serial Output]()
 - [Branch Naming Convention]()
