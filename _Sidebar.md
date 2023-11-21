@@ -3,6 +3,7 @@
 **Developer's Guide**
 - [Install Dependencies](https://github.com/DallasFormulaRacing/DashboardDisplay/wiki/Install-Dependencies)
 - [Running the Starter Package](https://github.com/DallasFormulaRacing/DashboardDisplay/wiki/Running-the-Starter-Package)
+- [Running the Developer Package](https://github.com/DallasFormulaRacing/DashboardDisplay/wiki/Running-the-Developer-Package)
 - [Build, Flash, and Debug]()
 - [Viewing Serial Output]()
 - [Branch Naming Convention]()
