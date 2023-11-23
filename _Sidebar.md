@@ -5,7 +5,8 @@
 - [Running the Starter Package](https://github.com/DallasFormulaRacing/DashboardDisplay/wiki/Running-the-Starter-Package)
 - Running the Developer Package
   - Microprocessor (Arm Cortex-A7)
-    - [Installing A7 Dependencies](https://github.com/DallasFormulaRacing/DashboardDisplay/wiki/Arm-Cortex%E2%80%90A-Dependencies)
+    - [Installing Dependencies](hhttps://github.com/DallasFormulaRacing/DashboardDisplay/wiki/Installing-Arm-Cortex%E2%80%90A-Dependencies)
+    - [Running Software]()
 - [Build, Flash, and Debug]()
 - [Viewing Serial Output]()
 - [Branch Naming Convention]()
