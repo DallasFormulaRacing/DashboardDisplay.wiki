@@ -5,7 +5,7 @@ This enables:
 
 To follow along the [official tutorial](https://wiki.st.com/stm32mpu/wiki/STM32MP1_Developer_Package#Installing_the_Starter_Package), go to  Section 5: _Installing the components to develop software running on Arm Cortex-A (OpenSTLinux distribution)_
 
-## Setting up the SDK
+## Software Development Kit (SDK)
 
 ### Installing the SDK
 Create and move to your working directory:
@@ -87,4 +87,11 @@ Check the SDK version:
 ```
 echo $OECORE_SDK_VERSION
 ```
+
+## OpenSTLinux Board Support Package (BSP)
+For now, we do not want to modify the BSP nor add Linux kernel modules that are external to the device tree.
+
+## Debug Symbol Files
+For now, we are debugging the BSP components using GDB.
+
 
