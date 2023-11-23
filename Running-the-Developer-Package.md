@@ -65,6 +65,7 @@ From the `developer-package/` directory, source the SDK:
 - Alternatively, you can use `.` instead of `source`
 ```
 source SDK/environment-setup-cortexa7t2hf-neon-vfpv4-ostl-linux-gnueabi
+- This must be done for every new terminal instance that is going to cross-compile.
 ```
 
 ### Verifying the SDK
