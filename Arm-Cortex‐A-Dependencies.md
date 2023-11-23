@@ -1,14 +1,11 @@
-https://wiki.st.com/stm32mpu/wiki/STM32MP1_Developer_Package
-
-## Pre-requisite
-See the [Running the Starter Package](https://github.com/DallasFormulaRacing/DashboardDisplay/wiki/Running-the-Starter-Package) page.
-
-## Setting up the SDK
 This enables:
 - Cross compilation
 - Using the required version of the C compiler (GCC)
 - etc.
 
+To follow along the [official tutorial](https://wiki.st.com/stm32mpu/wiki/STM32MP1_Developer_Package#Installing_the_Starter_Package), go to  Section 5: _Installing the components to develop software running on Arm Cortex-A (OpenSTLinux distribution)_
+
+## Setting up the SDK
 
 ### Installing the SDK
 Create and move to your working directory:
