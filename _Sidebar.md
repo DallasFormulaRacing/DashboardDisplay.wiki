@@ -6,7 +6,7 @@
 - Running the Developer Package
   - Microprocessor (Arm Cortex-A7)
     - [Installing Dependencies](https://github.com/DallasFormulaRacing/DashboardDisplay/wiki/Installing-Arm-Cortex%E2%80%90A-Dependencies)
-    - [Running Software]()
+    - [Running Software](https://github.com/DallasFormulaRacing/DashboardDisplay/wiki/running-software)
   - Microcontroller (Arm Cortex-M4)
     - [Installing Dependencies](https://github.com/DallasFormulaRacing/DashboardDisplay/wiki/Installing-Arm-Cortex%E2%80%90M-Dependencies)
     - [Running Firmware]()
