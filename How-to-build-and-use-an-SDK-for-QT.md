@@ -1,5 +1,9 @@
 Here, we are going to leverage ST's Distribution Package to build an SDK for a Developer Package.
 
+[Reference](https://wiki.st.com/stm32mpu/wiki/How_to_build_and_use_an_SDK_for_QT).
+
+[Example article](https://barenakedembedded.com/how-to-set-up-stm32mp1-with-qt/).
+
 ## Install Dependencies
 
 ### Install Repo
