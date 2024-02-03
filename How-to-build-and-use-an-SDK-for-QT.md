@@ -193,3 +193,5 @@ The screen should now display a 3D "Qt" object rotating.
 ## Using the Image to build an SDK
 
 todo
+
+[bitbake tasks](https://wiki.rdkcentral.com/display/RDK/Yocto+Developer+Guide) that work with the `bitbake -c [task]` command.
