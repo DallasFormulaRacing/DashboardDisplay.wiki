@@ -151,6 +151,45 @@ Using `ll` yields the following contents. Note that there is so many files, that
 
 ![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/fb59bfa3-e978-4e17-bcdd-8158cb36213e)
 
+## Running Example Qt Applications
+
+These applications are already cross-compiled to run on our particular embedded device.
+
+- Set both BOOT switches to `1`
+- Insert the flashed Micro-SD card
+- Connect to the display
+- Connect to the internet via Ethernet cable
+- Power on
+
+You will see a still "OpenSTLinux" splash screen that does not do anything other than display the image.
+
+On the PC, login to the device:
+
+```
+ssh root@[ip-address]
+```
+
+You should now be logged into the board via SSH. Now, remove the splash screen:
+
+```
+psplash-drm-quit
+```
+
+The screen should be blank now, with nothing to display.
+
+```
+cd /usr/share/examples/
+```
+
+Here, there are plenty of examples in folders/sub-folders with their respective executable. For instance,
+
+```
+cd opengl/hellowindow
+./hellowindow
+```
+
+The screen should now display a 3D "Qt" object rotating.
+
 ## Using the Image to build an SDK
 
 todo
