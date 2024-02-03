@@ -114,3 +114,43 @@ bitbake [failed_package]
 Do this manually for all the failed packages, and then re-run `bitbake --continue st-example-image-qt`.
 
 This entire process of building the image took about 5 hours.
+
+## Flashing the Board with the New Linux Image
+
+Follow the same process as described in the Starter package for flashing the board with STM32CubeProgrammer.
+
+The `.tsv` file is located in the following directory:
+ 
+`distribution-package/build-openstlinuxeglfs-stm32mp1/tmp-glibc/deploy/images/stm32mp1/flashlayout_st-example-image-qt/extensible`
+
+- Notice that the subfolder is named on `/build-[image]-[machine]/` based on our IMAGE and MACHINE variables when setting the build environment.
+
+Using `ll` here will yield the following contents:
+
+```
+total 28
+drwxr-xr-x 2 user user 4096 Feb  2 23:57 ./
+drwxr-xr-x 5 user user 4096 Feb  2 23:57 ../
+-rw-r--r-- 1 user user  937 Feb  2 23:57 FlashLayout_sdcard_stm32mp135f-dk-extensible.tsv
+-rw-r--r-- 1 user user  942 Feb  2 23:57 FlashLayout_sdcard_stm32mp157a-dk1-extensible.tsv
+-rw-r--r-- 1 user user  942 Feb  2 23:57 FlashLayout_sdcard_stm32mp157c-dk2-extensible.tsv
+-rw-r--r-- 1 user user  942 Feb  2 23:57 FlashLayout_sdcard_stm32mp157d-dk1-extensible.tsv
+-rw-r--r-- 1 user user  942 Feb  2 23:57 FlashLayout_sdcard_stm32mp157f-dk2-extensible.tsv
+```
+
+![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/9e2532be-0099-43cd-8205-81bee475bcd9)
+
+
+Select the `.tsv` that is appropriate for your board.
+
+As for selecting the *Binaries path* on STM32CubeProgrammer, select the following directory:
+
+`distribution-package/build-openstlinuxeglfs-stm32mp1/tmp-glibc/deploy/images/stm32mp1`
+
+Using `ll` yields the following contents. Note that there is so many files, that the screenshot below does not show everything.
+
+![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/fb59bfa3-e978-4e17-bcdd-8158cb36213e)
+
+## Using the Image to build an SDK
+
+todo
