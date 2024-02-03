@@ -54,3 +54,23 @@ sudo apt-get install coreutils bsdmainutils sed curl bc lrzsz corkscrew cvs subv
 [Installing the OpenSTLinux Distribution](https://wiki.st.com/stm32mpu/wiki/STM32MP1_Distribution_Package#Installing_the_OpenSTLinux_distribution)
 
 Note that the `repo init` command is pointing to [tags from ST's manifest repository](https://github.com/STMicroelectronics/oe-manifest).
+
+```
+repo init -u https://github.com/STMicroelectronics/oe-manifest.git -b refs/tags/[latest tag]
+```
+
+```
+repo init -u https://github.com/STMicroelectronics/oe-manifest.git -b refs/tags/openstlinux-6.1-yocto-mickledore-mp1-v23.11.15
+repo sync
+```
+
+![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/1a7a492d-9849-498c-90ba-0ad6d5e8028f)
+
+## Initializing the OpenEmbedded Build Environment
+Accept terms and agreeements
+
+Available `DISTRO` and `MACHINE` variables are shown in the [OpenSTLinux distribution](https://wiki.st.com/stm32mpu/wiki/OpenSTLinux_distribution) page.
+
+![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/c3833734-f44f-45e2-82d8-76006271f37f)
+
+
