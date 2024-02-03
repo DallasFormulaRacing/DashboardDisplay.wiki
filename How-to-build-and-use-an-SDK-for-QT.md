@@ -64,7 +64,8 @@ repo init -u https://github.com/STMicroelectronics/oe-manifest.git -b refs/tags/
 repo sync
 ```
 
-![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/1a7a492d-9849-498c-90ba-0ad6d5e8028f)
+![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/0d6e4bc3-37fb-43d5-a434-27853181feca)
+
 
 ## Initializing the OpenEmbedded Build Environment
 Accept terms and agreeements
@@ -73,4 +74,17 @@ Available `DISTRO` and `MACHINE` variables are shown in the [OpenSTLinux distrib
 
 ![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/c3833734-f44f-45e2-82d8-76006271f37f)
 
+## Build the Image
+
+```
+bitbake [image]
+```
+
+```
+bitbake st-example-image-qt
+```
+
+You can also use the `--continue` flag to keep building despite an error with a package
+
+![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/c9bd94e3-794c-453d-8b04-9fd0855677d2)
 
