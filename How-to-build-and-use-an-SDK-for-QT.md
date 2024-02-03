@@ -72,6 +72,11 @@ Accept terms and agreeements
 
 Available `DISTRO` and `MACHINE` variables are shown in the [OpenSTLinux distribution](https://wiki.st.com/stm32mpu/wiki/OpenSTLinux_distribution) page.
 
+```
+DISTRO=openstlinux-eglfs MACHINE=stm32mp1 source layers/meta-st/scripts/envsetup.sh
+
+```
+
 ![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/c3833734-f44f-45e2-82d8-76006271f37f)
 
 ## Build the Image
