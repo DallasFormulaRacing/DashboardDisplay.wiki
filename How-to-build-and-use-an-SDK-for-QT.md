@@ -225,5 +225,8 @@ bitbake [recipe]
 
 This build command took about 5 more hours, after reducing how many threads and tasks are to run.
 
+The newly generated SDK can be found in the following directory:
+```
+cd tmp-glibc/deploy/sdk
 
 [bitbake tasks](https://wiki.rdkcentral.com/display/RDK/Yocto+Developer+Guide) that work with the `bitbake -c [task]` command.
