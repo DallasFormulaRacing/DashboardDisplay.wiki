@@ -82,12 +82,25 @@ Accept terms and agreeements
 
 Available `DISTRO` and `MACHINE` variables are shown in the [OpenSTLinux distribution](https://wiki.st.com/stm32mpu/wiki/OpenSTLinux_distribution) page.
 
+This command enables the build environment, and creates the `build.../` folder.
+
+
 ```
 DISTRO=openstlinux-eglfs MACHINE=stm32mp1 source layers/meta-st/scripts/envsetup.sh
-
 ```
 
 ![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/c3833734-f44f-45e2-82d8-76006271f37f)
+
+![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/0c851398-3d44-4f7d-b6b6-dcd92d768a8f)
+
+Inside the `build.../` folder, there is a `conf/local.conf` file. Open the file and write the following at the bottom:
+
+```
+PARALLEL_MAKE = "-j 10"
+BB_NUMBER_THREADS = "10"
+```
+
+This will help limit the number of threads building a package for generating the SDK, as well as the number of threads that are performing the `do_compile` task of each recipe.
 
 ## Build the Image
 
