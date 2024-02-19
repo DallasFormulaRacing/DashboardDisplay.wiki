@@ -205,6 +205,24 @@ The screen should now display a 3D "Qt" object rotating.
 
 ## Using the Image to build an SDK
 
-todo
+Source your environment again and return to your `build/...` folder. Run the following command:
+
+```
+bitbake --continue st-example-image-qt -c populate_sdk
+```
+
+Note that this command brought issues unless it ran completely without interruption. If an error occurs (such as the terminal crashing due to lack of memory, or the `gcc-crosssdk` recipe not being found as shown below), manually delete the `build/...` folder and repeat the process.
+
+![image](https://github.com/DallasFormulaRacing/DashboardDisplay/assets/71054319/da1a5f03-6747-4bb0-82a3-702b60194ac4)
+
+
+Due to the `--continue` flag, the final output will include a list of packages/recipes that failed to compile -- if any, at all. To fix this, clean and build each package manually before re-runnig `populate_sdk`.
+
+```
+bitbake -c cleansstate [recipe]
+bitbake [recipe]
+```
+
+
 
 [bitbake tasks](https://wiki.rdkcentral.com/display/RDK/Yocto+Developer+Guide) that work with the `bitbake -c [task]` command.
