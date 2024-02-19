@@ -223,6 +223,7 @@ bitbake -c cleansstate [recipe]
 bitbake [recipe]
 ```
 
+This build command took about 5 more hours, after reducing how many threads and tasks are to run.
 
 
 [bitbake tasks](https://wiki.rdkcentral.com/display/RDK/Yocto+Developer+Guide) that work with the `bitbake -c [task]` command.
